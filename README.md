@@ -1,6 +1,6 @@
 # Chestnut for Herdr
 
-¡Épale! I'm Oda. I'm Venezuelan, I run a lot of AI agents at the same time, and I wanted one screen where I can see
+¡Épale! I'm Oda. I run a lot of AI agents at the same time, and I wanted one screen where I can see
 what all of them are doing without going terminal by terminal. So I made Chestnut, a warm brown layout for the
 [Herdr](https://herdr.dev) desktop app. I put it together from pictures of other mods I liked online, and then I kept
 adding the things I needed.
