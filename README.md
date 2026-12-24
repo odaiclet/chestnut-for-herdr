@@ -138,7 +138,14 @@ AGENTS.md                  notes for changing it (for you or your agent)
 
 ## Licence
 
-MIT, so use it, change it and share it. Just keep the copyright line (see `LICENSE`). The Files and Changes mods come
+You can use Chestnut, change it and share it, **just give credit to my repo**. If you share it or make your own version,
+keep the `LICENSE` file (it has my link in it) and put something like this in your README:
+
+```
+Based on Chestnut for Herdr by Oda: https://github.com/odaiclet/chestnut-for-herdr
+```
+
+The licence is MIT. The Files and Changes mods come
 from Herdr (Apache 2.0) and many icons from Lucide and Feather: see `NOTICE.md`. This is a community layout. Herdr didn't
 make it and doesn't endorse it.
 

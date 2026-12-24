@@ -9,7 +9,8 @@ What changed in each version of Chestnut, newest first. Each public version is a
 
 ## Unreleased
 
-Nothing yet.
+### Changed
+- The licence is still MIT. The copyright line now has a link to this repo, and the README says how to give credit.
 
 ## 1.2.1 (2026-12-24)
 
