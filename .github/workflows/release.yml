@@ -1,0 +1,19 @@
+# When a push to main has a new version in VERSION, makes its Release from CHANGELOG.md.
+name: Release
+on:
+  push:
+    branches: [main]
+    paths: [VERSION, CHANGELOG.md, scripts/publish-releases.sh, scripts/release-notes.cjs, .github/workflows/release.yml]
+permissions:
+  contents: write
+concurrency: release
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          fetch-depth: 0
+      - run: bash scripts/publish-releases.sh
+        env:
+          GH_TOKEN: ${{ github.token }}

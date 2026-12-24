@@ -14,6 +14,15 @@ rewrites them on every start). Read them before changing a mod.
 Never copy the installed `layouts/chestnut.json` back here: the Cells view rewrites its
 `cells-grid` node at run time.
 
+## Making a release
+
+1. While you work, add what changed to **Unreleased** in `CHANGELOG.md`, in plain words, under New, Changed, Fixed or
+   Security. If people must do something when they update, add a **Before you update** line.
+2. To release, rename Unreleased to `## 1.2.3 (YYYY-MM-DD)`, put a new empty Unreleased above it, and write the same
+   number in `VERSION`. New features raise the middle number, fixes the last one.
+3. Run `node scripts/release-notes.cjs --check`, commit and push. `.github/workflows/release.yml` makes the tag and the
+   GitHub Release from those notes. Don't make them by hand.
+
 ## Gotchas found while building it
 
 - **Mods can't import from another mod folder** (`../x/kit.js` fails the check). That's why Chestnut

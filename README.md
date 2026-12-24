@@ -89,6 +89,8 @@ Some parts need a bit more:
   notifications. It's optional because once `keys.json` is edited, Herdr stops adding its new default shortcuts to it.
   The same actions are in the command palette (type "Chestnut").
 
+What changed in each version is in the [release notes](CHANGELOG.md).
+
 ## What it reads and runs
 
 A mod is code that runs on your computer, so you should know what this one does before you install it:
@@ -130,6 +132,7 @@ chestnut/                  the layout, as Herdr shares layouts (see its RECIPE.m
   mods/chestnut-changes/   Herdr's Changes mod, changed
 scripts/make-stars.cjs     draws the Butter background
 docs/                      the full feature list, and pictures
+CHANGELOG.md               release notes, version by version
 AGENTS.md                  notes for changing it (for you or your agent)
 ```
 
