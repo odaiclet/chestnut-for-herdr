@@ -1,0 +1,11 @@
+# Herdr writes these beside the mods
+gpui-kit.d.ts
+herdr.d.ts
+jsconfig.json
+# Your own Herdr state never belongs here
+shared.json
+settings.json
+data/
+*.log
+.env*
+.DS_Store

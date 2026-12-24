@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <radialGradient id="shell" cx="0.38" cy="0.32" r="0.75">
+      <stop offset="0" stop-color="#b8693d"/>
+      <stop offset="0.55" stop-color="#8a4626"/>
+      <stop offset="1" stop-color="#5a2a16"/>
+    </radialGradient>
+    <linearGradient id="cap" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3dcb6"/>
+      <stop offset="1" stop-color="#d9b788"/>
+    </linearGradient>
+    <clipPath id="nut"><path d="M32 6C23 12 10 21 10 36c0 12 10 21 22 21s22-9 22-21C54 21 41 12 32 6Z"/></clipPath>
+  </defs>
+  <path d="M32 6C23 12 10 21 10 36c0 12 10 21 22 21s22-9 22-21C54 21 41 12 32 6Z" fill="url(#shell)"/>
+  <g clip-path="url(#nut)">
+    <path d="M6 43c8 5 16 7 26 7s18-2 26-7v20H6Z" fill="url(#cap)"/>
+    <g fill="#c49a6a" opacity=".7">
+      <circle cx="20" cy="51" r="1"/><circle cx="27" cy="53" r="1"/><circle cx="34" cy="52" r="1"/>
+      <circle cx="41" cy="53" r="1"/><circle cx="47" cy="50" r="1"/><circle cx="23" cy="55.5" r="1"/>
+      <circle cx="31" cy="56" r="1"/><circle cx="38" cy="56" r="1"/><circle cx="44" cy="55" r="1"/>
+    </g>
+  </g>
+  <path d="M32 6C23 12 10 21 10 36c0 12 10 21 22 21s22-9 22-21C54 21 41 12 32 6Z" fill="none" stroke="#3f1c0e" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M32 6.5V2.5" stroke="#3f1c0e" stroke-width="3" stroke-linecap="round"/>
+  <ellipse cx="22" cy="23" rx="5" ry="8" transform="rotate(32 22 23)" fill="#ffffff" opacity=".28"/>
+  <circle cx="20.5" cy="18.5" r="1.8" fill="#ffffff" opacity=".55"/>
+  <ellipse cx="24.5" cy="34" rx="2.8" ry="3.4" fill="#2a120a"/>
+  <ellipse cx="39.5" cy="34" rx="2.8" ry="3.4" fill="#2a120a"/>
+  <circle cx="25.6" cy="32.6" r="1" fill="#ffffff"/>
+  <circle cx="40.6" cy="32.6" r="1" fill="#ffffff"/>
+  <ellipse cx="19.5" cy="40" rx="3.6" ry="2.2" fill="#f2b8c0" opacity=".75"/>
+  <ellipse cx="44.5" cy="40" rx="3.6" ry="2.2" fill="#f2b8c0" opacity=".75"/>
+  <path d="M29 39.5c1.6 1.8 4.4 1.8 6 0" fill="none" stroke="#2a120a" stroke-width="1.8" stroke-linecap="round"/>
+</svg>

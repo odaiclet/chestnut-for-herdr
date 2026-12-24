@@ -1,0 +1,127 @@
+{
+  "place": "none",
+  "title": "Chestnut",
+  "palette": [
+    {
+      "title": "Chestnut: Board",
+      "command": "chestnut.board",
+      "words": "dashboard kanban"
+    },
+    {
+      "title": "Chestnut: Cells",
+      "command": "chestnut.cells",
+      "words": "grid terminals agents"
+    },
+    {
+      "title": "Chestnut: Timeline",
+      "command": "chestnut.timeline",
+      "words": "beads commits tasks history diff git"
+    },
+    {
+      "title": "Chestnut: Beads",
+      "command": "chestnut.beads",
+      "words": "tasks files grid dots matrix commits"
+    },
+    {
+      "title": "Chestnut: Search files",
+      "command": "chestnut.find",
+      "words": "find open quick file name"
+    },
+    {
+      "title": "Chestnut: Work",
+      "command": "chestnut.work",
+      "words": "tabs panes"
+    },
+    {
+      "title": "Chestnut: Asks",
+      "command": "chestnut.asks",
+      "words": "questions answer blocked"
+    },
+    {
+      "title": "Chestnut: Copy on select (turn on or off)",
+      "command": "chestnut.copy-on-select",
+      "words": "clipboard selection copy mouse"
+    },
+    {
+      "title": "Chestnut: Show notifications and asks",
+      "command": "chestnut.inbox",
+      "words": "bell inbox dismiss"
+    },
+    {
+      "title": "Chestnut: Minimize all cells",
+      "command": "chestnut.minimize-all",
+      "words": "hide cells"
+    },
+    {
+      "title": "Chestnut: Show all cells",
+      "command": "chestnut.show-all",
+      "words": "restore cells unhide"
+    },
+    {
+      "title": "Chestnut: Dismiss all notifications",
+      "command": "chestnut.dismiss-all",
+      "words": "clear bell inbox"
+    },
+    {
+      "title": "Chestnut: Collapse or expand Spaces and Agents",
+      "command": "chestnut.sidebar",
+      "words": "fold sidebar strip icons narrow"
+    },
+    {
+      "title": "Chestnut: Collapse all agents",
+      "command": "chestnut.fold-agents",
+      "words": "fold sidebar sessions"
+    },
+    {
+      "title": "Chestnut: Expand all agents",
+      "command": "chestnut.unfold-agents",
+      "words": "unfold sidebar sessions"
+    },
+    {
+      "title": "Chestnut: Scroll cell tabs right",
+      "command": "chestnut.dock-right",
+      "words": "pills dock more sessions next"
+    },
+    {
+      "title": "Chestnut: Scroll cell tabs left",
+      "command": "chestnut.dock-left",
+      "words": "pills dock sessions previous"
+    },
+    {
+      "title": "Chestnut: Review a file…",
+      "command": "chestnut.review",
+      "words": "open read markdown edit file viewer preview"
+    },
+    {
+      "title": "Chestnut: Close review panes",
+      "command": "chestnut.close-reviews",
+      "words": "review file pane close"
+    },
+    {
+      "title": "Chestnut: Look: Hazelnut",
+      "command": "chestnut.look:hazelnut",
+      "words": "appearance theme brown glass milk chocolate"
+    },
+    {
+      "title": "Chestnut: Look: Butter",
+      "command": "chestnut.look:butter",
+      "words": "appearance theme light cream white chocolate"
+    },
+    {
+      "title": "Chestnut: Look: Cacao",
+      "command": "chestnut.look:cacao",
+      "words": "appearance theme dark black dark chocolate"
+    },
+    {
+      "title": "Chestnut: Files: follow the terminal again",
+      "command": "chestnut.files-follow",
+      "words": "files changes folder reset terminal cwd"
+    }
+  ],
+  "link_handlers": [
+    {
+      "kind": "file",
+      "pattern": "."
+    }
+  ]
+}

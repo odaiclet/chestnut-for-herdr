@@ -1,0 +1,9 @@
+{
+  "layout:chestnut": {
+    "cmd-alt-1": "chestnut.board",
+    "cmd-alt-2": "chestnut.cells",
+    "cmd-alt-3": "chestnut.work",
+    "cmd-alt-a": "chestnut.asks",
+    "cmd-alt-n": "chestnut.inbox"
+  }
+}
