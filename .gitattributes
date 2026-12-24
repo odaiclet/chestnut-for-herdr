@@ -1,3 +1,4 @@
 # The same line endings everywhere: Windows would otherwise turn them into CRLF
 * text=auto eol=lf
 *.jpg binary
+*.png binary

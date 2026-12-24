@@ -1,5 +1,7 @@
 # Working on Herdr Chestnut
 
+**Asked to install Chestnut?** Follow `SETUP-PROMPT.md` and skip this file: it is for changing the mod.
+
 The API truth is `~/.config/herdr-app/AGENTS.md`, `herdr.d.ts` and `gpui-kit.d.ts` (Herdr
 rewrites them on every start). Read them before changing a mod.
 

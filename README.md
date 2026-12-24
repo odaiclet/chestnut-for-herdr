@@ -1,70 +1,87 @@
 # Chestnut for Herdr
 
-A warm layout for the Herdr desktop app: frosted brown glass cards over a soft mocha picture
-with pink and caramel glows, cream text, light pink accents, and every agent (one per space)
-in a colour of its own that all its sessions share. Watch your coding agents, answer their
-questions, see what their subagents are doing, and see which task changed which file.
+¡Épale! I'm Oda. I'm Venezuelan, I run a lot of AI agents at the same time, and I wanted one screen where I can see
+what all of them are doing without going terminal by terminal. So I made Chestnut, a warm brown layout for the
+[Herdr](https://herdr.dev) desktop app. I put it together from pictures of other mods I liked online, and then I kept
+adding the things I needed.
 
-This is a community layout. It isn't made or endorsed by Herdr.
+![The Board: a column per agent, and their questions on the right](chestnut/preview.png)
 
-![Chestnut](chestnut/layouts/chestnut.svg)
+*The sessions and projects in these pictures are made up.*
+
+## Install it by asking your AI agent
+
+Open the AI agent you like (Claude Code, Codex, Cursor, Gemini, whichever one you use, as long as it can run commands on
+your computer) and tell it this:
+
+```
+Install Oda's Chestnut layout for Herdr from https://github.com/odaiclet/chestnut-for-herdr
+```
+
+That's it. It checks if you're on Windows, macOS or Linux, tells you what it's going to do, waits for your yes, and
+installs it the right way for your system. Keep the link in the sentence so it doesn't have to guess which Chestnut you
+mean. You need the Herdr app installed and opened at least once before you start.
+
+The steps it follows are in [SETUP-PROMPT.md](SETUP-PROMPT.md) if you want to read them first.
 
 ## What you get
 
-| Where | What it does |
+**The Board.** Every agent gets a column and every session gets a card that says if it needs you, is working, is ready
+or is idle. The agent that has waited the longest for you is at the top.
+
+**Answers without digging.** When an agent asks something, the question shows up on the right and you answer it there.
+If it's a yes or no question you get a Yes button and a No button.
+
+**What your subagents are doing.** This is the part I absolutely love. When Claude Code starts subagents you get a
+banner, you click it, and you see the task, every command and the report, with a tab for each one. If you don't like
+where one is going there's a button to ask for changes.
+
+![Subagents: a tab for each one, with its task and its commands](docs/subagents.jpg)
+
+**Beads.** Your files are on the left, your tasks are across the top, and a glowing dot shows where a task changed a
+file. Click the dot and you see the diff. The tasks come from [Beads](https://github.com/gastownhall/beads), but if you
+don't use it you can look at your commits instead.
+
+![Beads: files by task, with a dot for each change](docs/beads.jpg)
+
+**Three looks, all of them chocolate.** Hazelnut is the brown one in the first picture. Butter is white chocolate, with
+a cream galaxy and tiny stars that twinkle. Cacao is the dark one, and I'm from Venezuela, so there had to be a cacao.
+
+![Butter, the light look](docs/butter.jpg)
+
+There's also a timeline of your commits, all your terminals on one screen, a file search, a place to read and edit files,
+and a sidebar you can collapse. The full list is in [docs/FEATURES.md](docs/FEATURES.md).
+
+## Install it yourself
+
+If you'd rather type the commands:
+
+| Your computer | Commands |
 |---|---|
-| **Board** (top tab) | A dashboard: Finished today (with an hourly chart), Needs you, Working, Ready and Agents tiles; a **Next move** banner with the question that has waited longest; and a column per agent, with a card per session. A banner on each card says whether it needs you, is working, ready or idle. |
-| **Cells** (top tab) | Every session's live terminal on one screen, in a grid: agents, and plain terminals too (dev servers, Docker logs, shells); the dock's **All / Agents only** switch narrows it. Each cell has a header in the agent's colour, led by the agent's name in bold with the session's name after it, smaller (double-click it to rename): click the dot to change colour, the bell badge to dismiss its notifications, and the buttons to open its tab, maximize it, or **minimize** it. |
-| Dock (above the cells) | One pill per session, like window tabs. Faded pills are minimized cells: click one to bring it back. The eye on each pill minimizes or restores it. Show all / Minimize all on the right. When there are more pills than fit, the strip scrolls sideways (trackpad or wheel) and ‹ › buttons at its ends page through the rest; they dim at either end. Palette: "Chestnut: Scroll cell tabs left/right". |
-| **Timeline** (top tab) | Your repositories' commits, or tasks, newest first. Click one to see the files it changed and their diffs, and open any file from there. |
-| **Beads** (top tab) | A grid: your files down the side, tasks (or commits) across the top, and a glowing dot where a task changed a file. Click a dot for the files and the diff. Tasks come from the [Beads](https://github.com/gastownhall/beads) tracker; without it, use Commits. |
-| **Work** (top tab) | Herdr's normal tabs and split panes, as cards. |
-| **Subagents** | When a Claude Code session starts subagents, a banner appears on its cell, on its Board card and above its terminal in Work. Click it for a pop-up with a tab per subagent: its task, every step and command, and its report. **Ask for changes** sends your request to the session that started it, which passes it on. |
-| **Right panel** | Two cards, one above the other (drag the gap between them to resize; the inbox button or × hides both):<br>**Notifications** (top): every time an agent needed you or finished, newest first. Click one to go there, × to dismiss it, or Dismiss all.<br>**Asks** (below): one card per agent waiting on you. Two kinds:<br>• A dialog (QUESTION / APPROVAL / DECISION): the question and its numbered options. Pick one and press **Answer**; Chestnut presses that number in the agent's terminal. Yes-or-no questions get **Yes** and **No** buttons.<br>• A **FOLLOW-UP**: the agent finished its turn and its answer ends with a question ("Want me to fix that one too?"). Agents in auto mode ask this way, not with dialogs. The card shows the question, what led up to it and any numbered choices. **Answer** sends the picked choice; **Reply** opens a box to type an answer (Enter sends). Either is sent as your next message.<br>Every card also has **Open** (go to the terminal) and × (dismiss until it asks something new). Chestnut reads the agents' screens even while this panel is closed, so the Asks badge and the Board are always current. |
-| Files panel | A **search bar** finds any file in the folder. The Files panel follows the focused terminal's folder. Its header buttons change that: **↰ Up** one folder, **⌂ the space's folder** (where the space's terminals start), and **choose any folder** (the system picker). Your choice sticks to that space until you press the **terminal** button that appears, which follows the terminal again. The **Changes** panel always shows the same folder as Files, so picking a repo in Files shows its git changes too. Hover the folder name for its full path. |
-| **Looks** | Three looks, after three chocolates. **Hazelnut**: brown glass over a mocha picture, cream text, pink accents (the original). **Butter** (white chocolate): cream cards over a pale galaxy with twinkling stars, brown text, pink accents. **Cacao** (dark chocolate): #211B1A and #382A28 panels on black, cream text, tan accents. Pick one from the sidebar's **Look** item (bottom left) or the palette ("Chestnut: Look: …"). Everything follows: panels, terminals and their colours, cards, badges, Files and Changes. Herdr's own theme list also shows the Butter and Cacao terminal themes; picking one there only changes the colours Herdr derives from the theme, so use Chestnut's Look instead. |
-| Copy on select | Select text in a terminal and it's copied as soon as you let go; a "Copied" chip flashes in the top bar. Palette: "Chestnut: Copy on select (turn on or off)". |
-| **Review pane** | Read a file in Herdr, and fix it there. **Click a file in the Files panel** to open it in the review pane (**double-click** to open it ready to edit), or Cmd-click a file path in any terminal or agent chat (relative, wrapped and space-containing paths are found too): the Files panel then opens on that file too (its folders expanded, the file highlighted), switching to the file's repository if it's outside the folder shown. Markdown shows formatted (headings, tables, lists, code); other text files show as code with line numbers, at the clicked line. **Edit** switches to the source; **Save** or ⌘S writes it, and a toast, a green "✓ Saved" and the time confirm it. It follows the file: when an agent rewrites it, the view reloads, and with unsaved edits it asks you to keep yours or take theirs. **One review pane per tab**, to the right of the terminal and named after the file: opening another file replaces what it shows (with unsaved edits, it asks first). Its toolbar always shows **Expand** and **Close**. In Cells and Board it opens as a floating window instead. Palette: "Chestnut: Review a file…", "Chestnut: Close review panes". Agents can open a file for you: `herdr-app do chestnut.review:/path/file.md` (or `chestnut.review-edit:`). Images, PDFs and web links keep Herdr's usual opener. |
-| Inbox button (top right) | One tray icon shows or hides the right panel. Its badge counts what's waiting and unread notifications together: rose while an agent waits on an answer, soft pink when there are only notifications. Hover it for the breakdown. A "needs you" notification goes by itself once you answer. |
-| Sidebar | At the top, the chestnut and the name "Chestnut" (change it: `TITLE` at the top of `chestnut/mods/chestnut/side.js`). Then Herdr's spaces, then your agents: each agent's header has its colour tab (click it for the next colour) and its sessions hang below on a line of that colour, with status, time, notification badge (click to dismiss) and an eye to minimize or restore the cell. Click an agent's header to fold its sessions away (a folded agent still shows what's waiting, its unread count and a working spinner); the button by the "Agents" title folds or unfolds them all. The **‹** button at the top collapses the sidebar to a slim strip of icons, and **›** opens it again. Ctrl+Shift+B hides it completely (it's a Herdr shortcut, so yours may differ). |
-| Renaming sessions | Hover a session in the sidebar and press the pencil (or double-click its name), or use the pencil on its cell header. The name you give wins over the agent's changing title and stays with the session, through moves too. Save it empty to show the agent's own title again. |
-| Moving sessions | Move a session into another agent: hover it in the sidebar and press ⇄ (or ⇄ on its cell), then pick the agent; or drag the session onto the agent's header. It becomes a new tab there and keeps running, with its name and history; it takes the new agent's colour. If it was the last session of its old space, that space closes. |
-| Status bar | Counts by status, answers and unread notifications today, the clock. |
+| Windows (PowerShell) | `git clone https://github.com/odaiclet/chestnut-for-herdr`<br>`cd chestnut-for-herdr`<br>`powershell -NoProfile -ExecutionPolicy Bypass -File install.ps1 -Switch` |
+| macOS or Linux | `git clone https://github.com/odaiclet/chestnut-for-herdr`<br>`cd chestnut-for-herdr`<br>`./install.sh --switch` |
 
-Herdr's own pop-up notifications also take the Chestnut look, with a × to dismiss.
+Some parts need a bit more:
 
-## Install
-
-You need the [Herdr](https://herdr.dev) desktop app, opened at least once. Then:
-
-```sh
-git clone https://github.com/odaiclet/chestnut-for-herdr
-cd chestnut-for-herdr
-./install.sh --switch                                                     # macOS / Linux
-powershell -NoProfile -ExecutionPolicy Bypass -File install.ps1 -Switch   # Windows
-```
-
-Or paste `SETUP-PROMPT.md` into Claude Code and let it do the install.
-
-| Also needed for | What |
+| To use | You need |
 |---|---|
 | Timeline, Beads, subagents, file search | [Node.js](https://nodejs.org) and Git on your PATH |
 | Tasks in Timeline and Beads (optional) | [Beads](https://github.com/gastownhall/beads) (`bd`), set up in the repository |
 | Subagents, and matching commits to sessions | Claude Code |
 
-- **Tested on:** the additions in 1.2.0 have only been tested on Windows 10. Reports from macOS and Linux are welcome.
-- Switch layout (bottom of the sidebar) goes back to your other layouts at any time; nothing in Herdr's own
-  layouts is changed.
-- `./install.sh --keys` (macOS and Linux) also adds shortcuts: `⌘⌥1` Board, `⌘⌥2` Cells, `⌘⌥3` Work,
-  `⌘⌥A` Asks, `⌘⌥N` notifications. It's optional because once Herdr's `keys.json` is edited,
-  Herdr stops adding its new default shortcuts to it. The same actions are in the command palette (type "Chestnut").
-- **Update:** `git pull` and run the installer again. It updates the mods and themes and keeps your installed
-  layout file. Coming from before 1.2.0, add `--reset-layout` (`-ResetLayout` on Windows) to get the new tabs;
-  that replaces your copy of the Chestnut layout.
+- **I've only tested the new things in 1.2.0 on Windows 10.** If you try it on macOS or Linux, open an issue and tell me
+  how it went.
+- To go back, click **Switch layout** at the bottom of the sidebar. Your other Herdr layouts stay as they were.
+- To update, run `git pull` and then the installer again. It keeps your copy of the layout. If you had Chestnut from
+  before 1.2.0, add `-ResetLayout` on Windows or `--reset-layout` on macOS and Linux to get the new tabs. That replaces
+  your copy of the Chestnut layout.
+- On macOS and Linux, `./install.sh --keys` adds shortcuts: `⌘⌥1` Board, `⌘⌥2` Cells, `⌘⌥3` Work, `⌘⌥A` Asks, `⌘⌥N`
+  notifications. It's optional because once `keys.json` is edited, Herdr stops adding its new default shortcuts to it.
+  The same actions are in the command palette (type "Chestnut").
 
 ## What it reads and runs
 
-Mods are code that runs on your computer, so here is what this one does:
+A mod is code that runs on your computer, so you should know what this one does before you install it:
 
 - It makes no network requests of its own and has no telemetry. Links you click open in your browser.
 - It reads your agents' terminal screens, to find their questions and answer them when you press a button.
@@ -93,7 +110,7 @@ your session names, folder paths and task history.
 ## How it's organized
 
 ```
-SETUP-PROMPT.md            paste into Claude Code to install
+SETUP-PROMPT.md            the steps your AI agent follows to install it
 install.sh, install.ps1    copy chestnut/ into Herdr's home
 chestnut/                  the layout, as Herdr shares layouts (see its RECIPE.md)
   layouts/                 the window: sidebar, top bar, the views, the right panel
@@ -102,10 +119,14 @@ chestnut/                  the layout, as Herdr shares layouts (see its RECIPE.m
   mods/chestnut-files/     Herdr's Files mod, changed
   mods/chestnut-changes/   Herdr's Changes mod, changed
 scripts/make-stars.cjs     draws the Butter background
+docs/                      the full feature list, and pictures
 AGENTS.md                  notes for changing it (for you or your agent)
 ```
 
 ## Licence
 
-MIT, see `LICENSE`. The Files and Changes mods come from Herdr (Apache 2.0) and many icons from Lucide and Feather:
-see `NOTICE.md`.
+MIT, so use it, change it and share it. Just keep the copyright line (see `LICENSE`). The Files and Changes mods come
+from Herdr (Apache 2.0) and many icons from Lucide and Feather: see `NOTICE.md`. This is a community layout. Herdr didn't
+make it and doesn't endorse it.
+
+If you make your own version, show me. ¡Que lo disfrutes! 🇻🇪

@@ -7,14 +7,23 @@
 param([switch]$Switch, [switch]$ResetLayout, [string]$HerdrHome)
 $ErrorActionPreference = "Stop"
 $src = Join-Path $PSScriptRoot "chestnut"
+# herdr-app is a windowed program: PowerShell only waits for it, and sees its exit code, when its output is piped.
 $cli = Get-Command herdr-app -ErrorAction SilentlyContinue
+if (-not $cli -and $env:LOCALAPPDATA) {
+  # Herdr's usual folder, which isn't always on PATH (this only changes PATH for this run).
+  $usual = Join-Path $env:LOCALAPPDATA "Programs\herdr-app"
+  if (Test-Path (Join-Path $usual "herdr-app.exe")) {
+    $env:Path += ";$usual"
+    $cli = Get-Command herdr-app -ErrorAction SilentlyContinue
+  }
+}
 
 # Herdr's home: -HerdrHome, $env:HERDR_APP_HOME, the "Home:" line of `herdr-app --help`, else the usual spots.
 function Find-HerdrHome {
   if ($HerdrHome) { return $HerdrHome }
   if ($env:HERDR_APP_HOME) { return $env:HERDR_APP_HOME }
   if ($cli) {
-    foreach ($line in (& herdr-app --help 2>$null)) {
+    foreach ($line in ((& herdr-app --help | Out-String) -split "\r?\n")) {
       if ($line -match '^Home:\s*(\S+)') {
         $h = $Matches[1]
         if ($h -like '~*') { $h = Join-Path $HOME ($h.Substring(1).TrimStart('/', '\')) }
@@ -61,7 +70,7 @@ if ($ResetLayout -or -not (Test-Path $layout)) {
 if ($cli) {
   $failed = $false
   foreach ($m in @("chestnut", "chestnut-files", "chestnut-changes")) {
-    & herdr-app check (Join-Path $herdr "mods\$m")
+    & herdr-app check (Join-Path $herdr "mods\$m") | Out-Host
     if ($LASTEXITCODE -ne 0) { $failed = $true }
   }
   if ($failed) { Write-Host "A mod check failed (above)."; exit 1 }

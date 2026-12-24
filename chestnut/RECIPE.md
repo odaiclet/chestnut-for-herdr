@@ -6,7 +6,7 @@ shadows) over a soft mocha picture, cream text, light pink accents, and a colour
 agent's terminal in a grid (minimize and restore them like window tabs), an Asks panel that
 answers agents' questions in place, and a notification bell where each one can be dismissed.
 
-![Chestnut](layouts/chestnut.svg)
+![Chestnut](preview.png)
 
 ## What you see
 

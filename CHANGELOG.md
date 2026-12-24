@@ -3,6 +3,13 @@
 Chestnut for Herdr. Versions follow semver: a new minor version adds features, a patch fixes things.
 To update: `git pull`, then run the installer again.
 
+## 1.2.1 (2026-12-24)
+
+- Install it by asking your AI agent: `SETUP-PROMPT.md` now has the steps for each system.
+- Windows: the installer finds `herdr-app` in its usual folder when it isn't on PATH, so `-Switch` works there too.
+- Windows: the installer no longer says "A mod check failed" when the checks passed. It didn't wait for their result.
+- New README with pictures (made-up sessions). The full feature list moved to `docs/FEATURES.md`.
+
 ## 1.2.0 (2026-12-24)
 
 First public version. Coming from an earlier one, install with `--reset-layout` (`-ResetLayout` on Windows).
