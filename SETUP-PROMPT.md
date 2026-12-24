@@ -3,7 +3,7 @@
 **People:** tell your agent `Install Oda's Chestnut layout for Herdr from https://github.com/odaiclet/chestnut-for-herdr`.
 If it can't open links, paste everything below the line.
 
-**Agents:** if someone asked you to install Chestnut, follow the steps below. "I" and "me" are the person you're helping.
+**Agents:** if someone asked you to install or upgrade Chestnut, follow the steps below. For an upgrade, first compare the installed `mods/chestnut*` folders in Herdr's home with the version they came from (if you can tell), and warn the person if they have edits: the installer replaces those folders. "I" and "me" are the person you're helping.
 
 ---
 

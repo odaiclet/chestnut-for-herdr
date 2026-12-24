@@ -24,6 +24,16 @@ mean. You need the Herdr app installed and opened at least once before you start
 
 The steps it follows are in [SETUP-PROMPT.md](SETUP-PROMPT.md) if you want to read them first.
 
+### Already have it? Ask your agent to upgrade it
+
+```
+Upgrade Oda's Chestnut layout for Herdr to the latest version from https://github.com/odaiclet/chestnut-for-herdr. Follow SETUP-PROMPT.md in that repo, and keep my other layouts and settings.
+```
+
+If you changed Chestnut's own code or colours, save a copy first, because the installer replaces the mod and theme files.
+If your version is older than 1.2.0, your agent should ask before replacing your Chestnut layout. The new tabs need the
+new one.
+
 ## What you get
 
 **The Board.** Every agent gets a column and every session gets a card that says if it needs you, is working, is ready
